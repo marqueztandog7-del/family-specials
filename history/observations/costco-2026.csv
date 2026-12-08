@@ -3754,3 +3754,504 @@ run_started_at,run_kind,observed_at,store_ref,product_id,source,price_basis,pric
 2026-12-01T20:47:00Z,catalogue,2026-12-01T20:48:25Z,warehouse,26425,catalogue,in_store,each,999,1299,,1,costco_booklet,In-warehouse saving: $3.00 off,,,1,100G,$1.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
 2026-12-01T20:47:00Z,catalogue,2026-12-01T20:48:25Z,warehouse,176047,catalogue,in_store,each,1149,1499,,1,costco_booklet,In-warehouse saving: $3.50 off,,,0.67,100G,$0.67 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
 2026-12-01T20:47:00Z,catalogue,2026-12-01T20:48:25Z,warehouse,158015,catalogue,in_store,each,2799,3499,,1,costco_booklet,In-warehouse saving: $7.00 off,,,0.82,100G,$0.82 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,115720,specials,online_incl_delivery,each,2148,2798,,1,costco_saving,Save $6.50,,,1.5,HS,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1806245,specials,online_incl_delivery,each,2998,4998,,1,costco_saving,Save $20.00,,,,,,2026-12-04T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1012885,specials,online_incl_delivery,each,1698,2199,,1,costco_saving,Save $5.01,,,0.43,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,16398,specials,online_incl_delivery,each,2449,2899,,1,costco_saving,Save $4.50,,,4.09,HG,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,45967,specials,online_incl_delivery,each,,,,1,costco_saving,Save $17.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,20878,specials,online_incl_delivery,each,,,,1,costco_saving,Save $20.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1012891,specials,online_incl_delivery,each,1698,2199,,1,costco_saving,Save $5.01,,,0.43,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,228585,specials,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,5,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,260637,specials,online_incl_delivery,each,3998,4998,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,258690,specials,online_incl_delivery,each,6499,7999,,1,costco_saving,Save $15.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1901747,specials,online_incl_delivery,each,1999,2999,,1,costco_saving,Save $10.00,,,,,,2026-12-03T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,42138,specials,online_incl_delivery,each,,,,1,costco_saving,Save $15.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,272364,specials,online_incl_delivery,each,29999,66999,,1,costco_saving,Save $370.00,,,,,,2026-12-02T13:00:00Z,2026-12-30T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,9293949,specials,online_incl_delivery,each,2399,2999,,1,costco_saving,Save $6.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,219793,specials,online_incl_delivery,each,5299,6799,,1,costco_saving,Save $15.00,,,0.45,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1901749,specials,online_incl_delivery,each,1999,3499,,1,costco_saving,Save $15.00,,,,,,2026-12-05T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,12099,specials,online_incl_delivery,each,,,,1,costco_saving,Save $35.00,,,,,,2026-11-22T13:00:00Z,2027-01-01T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1863207,specials,online_incl_delivery,each,2499,3999,,1,costco_saving,Save $15.00,,,,,,2026-12-02T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,41953,specials,online_incl_delivery,each,,,,1,costco_saving,Save $8.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,265835,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,2007043,specials,online_incl_delivery,each,1999,3499,,1,costco_saving,Save $15.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1985324,specials,online_incl_delivery,each,3998,4998,,1,costco_saving,Save $10.00,,,,,,2026-12-05T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,229982,specials,online_incl_delivery,each,,,,1,costco_saving,Save $8.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1487588,specials,online_incl_delivery,each,19999,34999,,1,costco_saving,Save $150.00,,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1806216,specials,online_incl_delivery,each,2998,4998,,1,costco_saving,Save $20.00,,,,,,2026-12-05T13:00:00Z,2026-12-10T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,21806,specials,online_incl_delivery,each,,,,1,costco_saving,Save $12.00,,,,,,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1796177,specials,online_incl_delivery,each,2999,4299,,1,costco_saving,Save $13.00,,,,,,2026-12-01T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,205663,specials,online_incl_delivery,each,2498,4998,,1,costco_saving,Save $25.00,,,,,,2026-12-06T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1740629,specials,online_incl_delivery,each,24999,31999,,1,costco_saving,Save $70.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,284701,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,248170,specials,online_incl_delivery,each,9999,14999,,1,costco_saving,Save $50.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,270193,specials,online_incl_delivery,each,57999,99999,,1,costco_saving,Save $420.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,201274,specials,online_incl_delivery,each,3199,3799,,1,costco_saving,Save $6.00,,,2,HG,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,232150,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-11T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1945800,specials,online_incl_delivery,each,2248,2798,,1,costco_saving,Save $5.50,,,2.25,HG,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,237007,specials,online_incl_delivery,each,14999,24999,,1,costco_saving,Save $100.00,,,,,,2026-12-06T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,106745,specials,online_incl_delivery,each,1199,1599,,1,costco_saving,Save $4.00,,,0.89,HG,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,260165,specials,online_incl_delivery,each,9999,13999,,1,costco_saving,Save $40.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,35945,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,1.25,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,38792,specials,online_incl_delivery,each,,,,1,costco_saving,Save $11.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:04Z,online,1819539,specials,online_incl_delivery,each,9999,14999,,1,costco_saving,Save $50.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,260586,specials,online_incl_delivery,each,,,,1,costco_saving,Save $30.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,277457,specials,online_incl_delivery,each,12999,24999,,1,costco_saving,Save $120.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,95462,specials,online_incl_delivery,each,5999,7499,,1,costco_saving,Save $15.00,,,8.57,100ML,$8.57 per 100 ml,2026-11-30T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1606570,specials,online_incl_delivery,each,1999,3999,,1,costco_saving,Save $20.00,,,3.34,EA,,2026-12-04T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1986048,specials,online_incl_delivery,each,12999,16999,,1,costco_saving,Save $40.00,,,,,,2026-11-29T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1872236,specials,online_incl_delivery,each,19999,34999,,1,costco_saving,Save $150.00,,,,,,2026-12-02T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,208084,specials,online_incl_delivery,each,,,,1,costco_saving,Save $36.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,255442,specials,online_incl_delivery,each,23999,28999,,1,costco_saving,Save $50.00,,,,,,2026-12-02T13:00:00Z,2026-12-30T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1981256,specials,online_incl_delivery,each,4198,4998,,1,costco_saving,Save $8.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,7771540,specials,online_incl_delivery,each,1999,3699,,1,costco_saving,Save $17.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,269537,specials,online_incl_delivery,each,,,,1,costco_saving,Save $150.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1996707,specials,online_incl_delivery,each,8999,12999,,1,costco_saving,Save $40.00,,,,,,2026-11-26T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,192238,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,0.84,100ML,$0.84 per 100 ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,12111,specials,online_incl_delivery,each,,,,1,costco_saving,Save $9.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,130038,specials,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,47395,specials,online_incl_delivery,each,2299,2899,,1,costco_saving,Save $6.00,,,1.15,100ML,$1.15 per 100 ml,2026-11-17T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,198719,specials,online_incl_delivery,each,5498,6998,,1,costco_saving,Save $15.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,267134,specials,online_incl_delivery,each,19999,29999,,1,costco_saving,Save $100.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1800313,specials,online_incl_delivery,each,6999,8999,,1,costco_saving,Save $20.00,,,,,,2026-12-04T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,234478,specials,online_incl_delivery,each,,,,1,costco_saving,Save $36.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,261323,specials,online_incl_delivery,each,179999,199999,,1,costco_saving,Save $200.00,,,,,,2026-11-18T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,24758,specials,online_incl_delivery,each,,,,1,costco_saving,Save $7.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,195358,specials,online_incl_delivery,each,2399,2999,,1,costco_saving,Save $6.00,,,1.12,GR,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1819476,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1652990,specials,online_incl_delivery,each,4999,6499,,1,costco_saving,Save $15.00,,,3.91,HN,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,146913,specials,online_incl_delivery,each,2599,3199,,1,costco_saving,Save $6.00,,,2.17,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,235638,specials,online_incl_delivery,each,3499,5999,,1,costco_saving,Save $25.00,,,,,,2026-11-26T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,211285,specials,online_incl_delivery,each,7998,13999,,1,costco_saving,Save $60.01,,,,,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,1901880,specials,online_incl_delivery,each,2499,3499,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,50634,specials,online_incl_delivery,each,54999,69999,,1,costco_saving,Save $150.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,15941,specials,online_incl_delivery,each,849,1049,,1,costco_saving,Save $2.00,,,1.7,HG,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,16309,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,131602,specials,online_incl_delivery,each,9999,14999,,1,costco_saving,Save $50.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,38845,specials,online_incl_delivery,each,1999,2649,,1,costco_saving,Save $6.50,,,2.5,HG,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,280239,specials,online_incl_delivery,each,2199,2899,,1,costco_saving,Save $7.00,,,2.45,HG,,2026-11-30T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,230533,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-29T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,47394,specials,online_incl_delivery,each,2499,3199,,1,costco_saving,Save $7.00,,,1.25,100ML,$1.25 per 100 ml,2026-11-17T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,42658,specials,online_incl_delivery,each,1298,1698,,1,costco_saving,Save $4.00,,,4.64,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,262843,specials,online_incl_delivery,each,2699,3499,,1,costco_saving,Save $8.00,,,,,,2026-10-21T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,7771397,specials,online_incl_delivery,each,1999,2999,,1,costco_saving,Save $10.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:08Z,online,576850,specials,online_incl_delivery,each,5999,8999,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,269555,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1836270,specials,online_incl_delivery,each,9999,16999,,1,costco_saving,Save $70.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,183423,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,266411,specials,online_incl_delivery,each,34999,39999,,1,costco_saving,Save $50.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,222215,specials,online_incl_delivery,each,189998,239999,,1,costco_saving,Save $500.01,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,661093,specials,online_incl_delivery,each,1999,2999,,1,costco_saving,Save $10.00,,,,,,2026-12-07T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,269119,specials,online_incl_delivery,each,11999,14999,,1,costco_saving,Save $30.00,,,,,,2026-11-29T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,266047,specials,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,10,EA,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,209028,specials,online_incl_delivery,each,2299,2899,,1,costco_saving,Save $6.00,,,0.77,100ML,$0.77 per 100 ml,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,197710,specials,online_incl_delivery,each,2799,3499,,1,costco_saving,Save $7.00,,,2.34,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,279559,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,145297,specials,online_incl_delivery,each,4699,5999,,1,costco_saving,Save $13.00,,,4.7,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,122769,specials,online_incl_delivery,each,,,,1,costco_saving,Save $7.00,,,,,,2026-12-06T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1112221,specials,online_incl_delivery,each,4999,5999,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1882120,specials,online_incl_delivery,each,4998,5998,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,7771460,specials,online_incl_delivery,each,1999,2999,,1,costco_saving,Save $10.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,277358,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-26T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,2027264,specials,online_incl_delivery,each,8999,13999,,1,costco_saving,Save $50.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1326264,specials,online_incl_delivery,each,3399,3999,,1,costco_saving,Save $6.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,100087,specials,online_incl_delivery,each,9999,16999,,1,costco_saving,Save $70.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,47343,specials,online_incl_delivery,each,,,,1,costco_saving,Save $15.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,275729,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,259086,specials,online_incl_delivery,each,6999,9999,,1,costco_saving,Save $30.00,,,,,,2026-12-05T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,236445,specials,online_incl_delivery,each,6999,8999,,1,costco_saving,Save $20.00,,,,,,2026-12-02T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,233258,specials,online_incl_delivery,each,28999,38999,,1,costco_saving,Save $100.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1782904,specials,online_incl_delivery,each,22999,29999,,1,costco_saving,Save $70.00,,,,,,2026-12-07T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,268950,specials,online_incl_delivery,each,8999,12499,,1,costco_saving,Save $35.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,223270,specials,online_incl_delivery,each,15999,23999,,1,costco_saving,Save $80.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,208411,specials,online_incl_delivery,each,3199,3999,,1,costco_saving,Save $8.00,,,17.78,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1890708,specials,online_incl_delivery,each,1999,2999,,1,costco_saving,Save $10.00,,,,,,2026-12-07T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1022328,specials,online_incl_delivery,each,1999,2599,,1,costco_saving,Save $6.00,,,1,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,46395,specials,online_incl_delivery,each,2599,3299,,1,costco_saving,Save $7.00,,,0.87,100ML,$0.87 per 100 ml,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,285855,specials,online_incl_delivery,each,2499,3499,,1,costco_saving,Save $10.00,,,1,100ML,$1.00 per 100 ml,2026-11-22T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,274307,specials,online_incl_delivery,each,9999,14999,,1,costco_saving,Save $50.00,,,,,,2026-12-04T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,201734,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1992252,specials,online_incl_delivery,each,5999,8999,,1,costco_saving,Save $30.00,,,,,,2026-11-26T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1900693,specials,online_incl_delivery,each,26999,36999,,1,costco_saving,Save $100.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1324688,specials,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,259588,specials,online_incl_delivery,each,13999,21999,,1,costco_saving,Save $80.00,,,,,,2026-12-03T13:00:00Z,2026-12-25T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,254112,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,195863,specials,online_incl_delivery,each,28999,38999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1872206,specials,online_incl_delivery,each,59999,79999,,1,costco_saving,Save $200.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1819546,specials,online_incl_delivery,each,49998,99999,,1,costco_saving,Save $500.01,,,,,,2026-12-05T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,1783548,specials,online_incl_delivery,each,4999,7999,,1,costco_saving,Save $30.00,,,,,,2026-12-04T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,126393,specials,online_incl_delivery,each,24999,34999,,1,costco_saving,Save $100.00,,,,,,2026-11-26T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:13Z,online,56045,specials,online_incl_delivery,each,1999,2599,,1,costco_saving,Save $6.00,,,1.43,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,219132,specials,online_incl_delivery,each,5299,6799,,1,costco_saving,Save $15.00,,,0.45,EA,,2026-11-15T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,2026054,specials,online_incl_delivery,each,99999,129999,,1,costco_saving,Save $300.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,195816,specials,online_incl_delivery,each,11999,19999,,1,costco_saving,Save $80.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1784942,specials,online_incl_delivery,each,54999,79999,,1,costco_saving,Save $250.00,,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,12086,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-29T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1022330,specials,online_incl_delivery,each,1999,2599,,1,costco_saving,Save $6.00,,,1,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,49245,specials,online_incl_delivery,each,1999,2599,,1,costco_saving,Save $6.00,,,16.66,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,285074,specials,online_incl_delivery,each,,,,1,costco_saving,Save $350.00,,,,,,2026-12-02T13:00:00Z,2027-01-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,281074,specials,online_incl_delivery,each,14999,17999,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,281067,specials,online_incl_delivery,each,,,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,275699,specials,online_incl_delivery,each,,,,1,costco_saving,Save $50.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,271138,specials,online_incl_delivery,each,14999,19999,,1,costco_saving,Save $50.00,,,,,,2026-12-06T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,2026057,specials,online_incl_delivery,each,64999,74999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,195646,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1863710,specials,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,119988,specials,online_incl_delivery,each,45999,56999,,1,costco_saving,Save $110.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,7771419,specials,online_incl_delivery,each,2499,3999,,1,costco_saving,Save $15.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,35296,specials,online_incl_delivery,each,,,,1,costco_saving,Save $7.00,,,,,,2026-12-04T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,276612,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-23T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,268924,specials,online_incl_delivery,each,8999,12499,,1,costco_saving,Save $35.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,253256,specials,online_incl_delivery,each,14999,16999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,2026111,specials,online_incl_delivery,each,137999,189999,,1,costco_saving,Save $520.00,,,,,,2026-12-06T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1819571,specials,online_incl_delivery,each,2899,3499,,1,costco_saving,Save $6.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,166302,specials,online_incl_delivery,each,13998,19999,,1,costco_saving,Save $60.01,,,,,,2026-11-26T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,141624,specials,online_incl_delivery,each,6499,7999,,1,costco_saving,Save $15.00,,,3.25,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,109151,specials,online_incl_delivery,each,,,,1,costco_saving,Save $15.00,,,,,,2026-11-30T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,51210,specials,online_incl_delivery,each,1699,2099,,1,costco_saving,Save $4.00,,,1.18,HG,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,40550,specials,online_incl_delivery,each,,,,1,costco_saving,Save $50.00,,,,,,2026-11-30T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,245236,specials,online_incl_delivery,each,,,,1,costco_saving,Save $25.00,,,,,,2026-11-30T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,201394,specials,online_incl_delivery,each,3998,4998,,1,costco_saving,Save $10.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1819572,specials,online_incl_delivery,each,2899,3499,,1,costco_saving,Save $6.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,40718,specials,online_incl_delivery,each,,,,1,costco_saving,Save $50.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,36129,specials,online_incl_delivery,each,2399,2999,,1,costco_saving,Save $6.00,,,0.8,100ML,$0.80 per 100 ml,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,287544,specials,online_incl_delivery,each,16998,26998,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,287412,specials,online_incl_delivery,each,119999,149999,,1,costco_saving,Save $300.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,205859,specials,online_incl_delivery,each,17998,26998,,1,costco_saving,Save $90.00,,,,,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,1851480,specials,online_incl_delivery,each,15998,21999,,1,costco_saving,Save $60.01,,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,98551,specials,online_incl_delivery,each,13999,17999,,1,costco_saving,Save $40.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,7771466,specials,online_incl_delivery,each,1999,3699,,1,costco_saving,Save $17.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,41942,specials,online_incl_delivery,each,,,,1,costco_saving,Save $300.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,281037,specials,online_incl_delivery,each,,,,1,costco_saving,Save $35.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,276835,specials,online_incl_delivery,each,47999,67999,,1,costco_saving,Save $200.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,248211,specials,online_incl_delivery,each,6999,11999,,1,costco_saving,Save $50.00,,,,,,2026-11-30T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:18Z,online,235572,specials,online_incl_delivery,each,,,,1,costco_saving,Save $12.00,,,,,,2026-11-30T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,19840,specials,online_incl_delivery,each,2198,2798,,1,costco_saving,Save $6.00,,,8.8,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,113760,specials,online_incl_delivery,each,1798,2299,,1,costco_saving,Save $5.01,,,3,PR,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,106747,specials,online_incl_delivery,each,1199,1599,,1,costco_saving,Save $4.00,,,0.89,HG,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,56021,specials,online_incl_delivery,each,3999,5499,,1,costco_saving,Save $15.00,,,,,,2026-12-01T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,279187,specials,online_incl_delivery,each,6999,7999,,1,costco_saving,Save $10.00,,,7,100ML,$7.00 per 100 ml,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,273239,specials,online_incl_delivery,each,49999,69999,,1,costco_saving,Save $200.00,,,,,,2026-12-01T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,262845,specials,online_incl_delivery,each,2399,2999,,1,costco_saving,Save $6.00,,,,,,2026-10-21T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,220856,specials,online_incl_delivery,each,,,,1,costco_saving,Save $15.00,,,,,,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,1929776,specials,online_incl_delivery,each,4499,5499,,1,costco_saving,Save $10.00,,,,,,2026-11-12T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,1792518,specials,online_incl_delivery,each,3699,4499,,1,costco_saving,Save $8.00,,,2.72,HG,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,177529,specials,online_incl_delivery,each,68999,78999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,140906,specials,online_incl_delivery,each,9997,14997,,1,costco_saving,Save $50.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,280841,specials,online_incl_delivery,each,,,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,277859,specials,online_incl_delivery,each,8099,8999,,1,costco_saving,Save $9.00,,,11.57,100ML,$11.57 per 100 ml,2026-11-27T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,268942,specials,online_incl_delivery,each,8999,12499,,1,costco_saving,Save $35.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,263600,specials,online_incl_delivery,each,2799,3499,,1,costco_saving,Save $7.00,,,18.66,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,234140,specials,online_incl_delivery,each,13999,17999,,1,costco_saving,Save $40.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,229499,specials,online_incl_delivery,each,5799,6999,,1,costco_saving,Save $12.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,2026056,specials,online_incl_delivery,each,56999,64999,,1,costco_saving,Save $80.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,187270,specials,online_incl_delivery,each,57998,74999,,1,costco_saving,Save $170.01,,,,,,2026-11-30T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,175548,specials,online_incl_delivery,each,,,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,8000061,specials,online_incl_delivery,each,27999,49999,,1,costco_saving,Save $220.00,,,,,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,49151,specials,online_incl_delivery,each,,,,1,costco_saving,Save $11.00,,,,,,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,461047,specials,online_incl_delivery,each,2499,3499,,1,costco_saving,Save $10.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,259655,specials,online_incl_delivery,each,,,,1,costco_saving,Save $60.01,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,253403,specials,online_incl_delivery,each,5999,9999,,1,costco_saving,Save $40.00,,,,,,2026-11-26T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,248367,specials,online_incl_delivery,each,37999,61999,,1,costco_saving,Save $240.00,,,,,,2026-12-02T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,246612,specials,online_incl_delivery,each,2299,2899,,1,costco_saving,Save $6.00,,,1.36,MA,,2026-11-19T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,239151,specials,online_incl_delivery,each,,,,1,costco_saving,Save $500.01,,,,,,2026-12-03T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,218080,specials,online_incl_delivery,each,2999,3799,,1,costco_saving,Save $8.00,,,12.5,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,217439,specials,online_incl_delivery,each,,,,1,costco_saving,Save $12.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,2029137,specials,online_incl_delivery,each,24999,39999,,1,costco_saving,Save $150.00,,,,,,2026-12-01T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,2026059,specials,online_incl_delivery,each,164999,179999,,1,costco_saving,Save $150.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,2026053,specials,online_incl_delivery,each,89999,99999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,184383,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,1796162,specials,online_incl_delivery,each,4499,5499,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,287545,specials,online_incl_delivery,each,24999,34999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,281050,specials,online_incl_delivery,each,,,,1,costco_saving,Save $35.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,281047,specials,online_incl_delivery,each,,,,1,costco_saving,Save $35.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,280926,specials,online_incl_delivery,each,,,,1,costco_saving,Save $50.00,,,,,,2026-12-07T13:00:00Z,2026-12-10T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,278087,specials,online_incl_delivery,each,19998,47999,,1,costco_saving,Save $280.01,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,276833,specials,online_incl_delivery,each,42999,57999,,1,costco_saving,Save $150.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,259589,specials,online_incl_delivery,each,29999,39999,,1,costco_saving,Save $100.00,,,,,,2026-12-03T13:00:00Z,2026-12-25T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,254116,specials,online_incl_delivery,each,,,,1,costco_saving,Save $8.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,219890,specials,online_incl_delivery,each,25999,28999,,1,costco_saving,Save $30.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:22Z,online,213129,specials,online_incl_delivery,each,14999,29999,,1,costco_saving,Save $150.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,208413,specials,online_incl_delivery,each,3698,4698,,1,costco_saving,Save $10.00,,,10.28,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026115,specials,online_incl_delivery,each,289999,349999,,1,costco_saving,Save $600.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026067,specials,online_incl_delivery,each,,,,1,costco_saving,Save $820.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1929737,specials,online_incl_delivery,each,4999,5999,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1900505,specials,online_incl_delivery,each,3999,5999,,1,costco_saving,Save $20.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1861734,specials,online_incl_delivery,each,15999,19999,,1,costco_saving,Save $40.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,181390,specials,online_incl_delivery,each,4999,6999,,1,costco_saving,Save $20.00,,,41.66,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1812747,specials,online_incl_delivery,each,89999,119999,,1,costco_saving,Save $300.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1807229,specials,online_incl_delivery,each,79999,99999,,1,costco_saving,Save $200.00,,,,,,2026-12-03T13:00:00Z,2026-12-21T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1807161,specials,online_incl_delivery,each,89999,109999,,1,costco_saving,Save $200.00,,,,,,2026-12-03T13:00:00Z,2026-12-21T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,162891,specials,online_incl_delivery,each,7999,9999,,1,costco_saving,Save $20.00,,,4,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,157109,specials,online_incl_delivery,each,,,,1,costco_saving,Save $11.00,,,,,,2026-12-03T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,10610,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,100176,specials,online_incl_delivery,each,5299,6799,,1,costco_saving,Save $15.00,,,0.45,EA,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,49153,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,40298-EGB-MD,specials,online_incl_delivery,each,3499,4499,,1,costco_saving,Save $10.00,,,11.67,EA,,2026-11-30T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2826602,specials,online_incl_delivery,each,4499,5499,,1,costco_saving,Save $10.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,275752,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-11-22T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,270394,specials,online_incl_delivery,each,8999,10999,,1,costco_saving,Save $20.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,268941,specials,online_incl_delivery,each,8999,12499,,1,costco_saving,Save $35.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,261314,specials,online_incl_delivery,each,191999,214999,,1,costco_saving,Save $230.00,,,,,,2026-11-18T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,258955,specials,online_incl_delivery,each,16999,24999,,1,costco_saving,Save $80.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,251910,specials,online_incl_delivery,each,3199,3999,,1,costco_saving,Save $8.00,,,21.33,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,251860,specials,online_incl_delivery,each,2599,3299,,1,costco_saving,Save $7.00,,,8.67,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,247383,specials,online_incl_delivery,each,17998,34999,,1,costco_saving,Save $170.01,,,,,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,239235,specials,online_incl_delivery,each,36999,41999,,1,costco_saving,Save $50.00,,,,,,2026-12-02T13:00:00Z,2026-12-23T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,238373,specials,online_incl_delivery,each,26999,33999,,1,costco_saving,Save $70.00,,,,,,2026-12-02T13:00:00Z,2026-12-25T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,229033,specials,online_incl_delivery,each,24999,39999,,1,costco_saving,Save $150.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,219355,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,4,HG,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,218549,specials,online_incl_delivery,each,69999,99999,,1,costco_saving,Save $300.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,213032,specials,online_incl_delivery,each,1649,1999,,1,costco_saving,Save $3.50,,,1.38,100ML,$1.38 per 100 ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026155,specials,online_incl_delivery,each,65999,69999,,1,costco_saving,Save $40.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026114,specials,online_incl_delivery,each,234999,289999,,1,costco_saving,Save $550.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026113,specials,online_incl_delivery,each,113999,159999,,1,costco_saving,Save $460.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026107,specials,online_incl_delivery,each,53999,64999,,1,costco_saving,Save $110.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026069,specials,online_incl_delivery,each,389999,469999,,1,costco_saving,Save $800.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,2026064,specials,online_incl_delivery,each,89999,109999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,198923,specials,online_incl_delivery,each,,,,1,costco_saving,Save $7.00,,,,,,2026-12-06T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,191705,specials,online_incl_delivery,each,24999,35999,,1,costco_saving,Save $110.00,,,,,,2026-12-03T13:00:00Z,2026-12-25T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1900687,specials,online_incl_delivery,each,26999,36999,,1,costco_saving,Save $100.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1852222,specials,online_incl_delivery,each,299999,429999,,1,costco_saving,"Save $1,300.00",,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,1695551,specials,online_incl_delivery,each,54999,69999,,1,costco_saving,Save $150.00,,,,,,2026-12-05T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,114592,specials,online_incl_delivery,each,,,,1,costco_saving,Save $6.00,,,,,,2026-12-06T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,281048,specials,online_incl_delivery,each,,,,1,costco_saving,Save $35.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,280833,specials,online_incl_delivery,each,16999,24999,,1,costco_saving,Save $80.00,,,,,,2026-11-11T13:00:00Z,2027-01-06T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,278092,specials,online_incl_delivery,each,19998,47999,,1,costco_saving,Save $280.01,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:28Z,online,275960,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-11-19T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,272294,specials,online_incl_delivery,each,2599,3299,,1,costco_saving,Save $7.00,,,17.33,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,258865,specials,online_incl_delivery,each,109998,159999,,1,costco_saving,Save $500.01,,,,,,2026-12-02T13:00:00Z,2027-01-06T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,253745,specials,online_incl_delivery,each,14999,29999,,1,costco_saving,Save $150.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,251987,specials,online_incl_delivery,each,3499,4499,,1,costco_saving,Save $10.00,,,14.58,HN,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,248363,specials,online_incl_delivery,each,34999,54999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,247385,specials,online_incl_delivery,each,29999,56999,,1,costco_saving,Save $270.00,,,,,,2026-11-26T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,246772,specials,online_incl_delivery,each,,,,1,costco_saving,Save $20.00,,,,,,2026-11-30T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,246005,specials,online_incl_delivery,each,5999,7499,,1,costco_saving,Save $15.00,,,,,,2026-12-06T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,239866,specials,online_incl_delivery,each,34999,39999,,1,costco_saving,Save $50.00,,,,,,2026-12-02T13:00:00Z,2026-12-30T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,234277,specials,online_incl_delivery,each,16999,21999,,1,costco_saving,Save $50.00,,,,,,2026-12-05T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,230405,specials,online_incl_delivery,each,12998,15998,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,218068,specials,online_incl_delivery,each,4599,5799,,1,costco_saving,Save $12.00,,,25.55,HN,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,2026166,specials,online_incl_delivery,each,77999,89999,,1,costco_saving,Save $120.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,2026164,specials,online_incl_delivery,each,126999,174999,,1,costco_saving,Save $480.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,2026109,specials,online_incl_delivery,each,84999,129999,,1,costco_saving,Save $450.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,2026058,specials,online_incl_delivery,each,107999,119999,,1,costco_saving,Save $120.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,200028,specials,online_incl_delivery,each,111999,124999,,1,costco_saving,Save $130.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,191426,specials,online_incl_delivery,each,55999,65999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-23T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,1851433,specials,online_incl_delivery,each,3999,5499,,1,costco_saving,Save $15.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,177526,specials,online_incl_delivery,each,69999,87999,,1,costco_saving,Save $180.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,1695567,specials,online_incl_delivery,each,59999,84999,,1,costco_saving,Save $250.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,141983,specials,online_incl_delivery,each,19999,28999,,1,costco_saving,Save $90.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,140905,specials,online_incl_delivery,each,9997,14997,,1,costco_saving,Save $50.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,140553,specials,online_incl_delivery,each,1998,2499,,1,costco_saving,Save $5.01,,,4,HG,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,294794,specials,online_incl_delivery,each,89999,129999,,1,costco_saving,Save $400.00,,,,,,2026-12-07T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,288968,specials,online_incl_delivery,each,,,,1,costco_saving,Save $170.01,,,,,,2026-12-04T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,286555,specials,online_incl_delivery,each,299999,399999,,1,costco_saving,"Save $1,000.00",,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,280036,specials,online_incl_delivery,each,94999,119999,,1,costco_saving,Save $250.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,279610,specials,online_incl_delivery,each,39998,59998,,1,costco_saving,Save $200.00,,,,,,2026-12-06T13:00:00Z,2026-12-10T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,268021,specials,online_incl_delivery,each,124999,159999,,1,costco_saving,Save $350.00,,,,,,2026-12-05T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,265824,specials,online_incl_delivery,each,79999,99999,,1,costco_saving,Save $200.00,,,,,,2026-11-22T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,263433,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,259654,specials,online_incl_delivery,each,,,,1,costco_saving,Save $60.01,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,259653,specials,online_incl_delivery,each,,,,1,costco_saving,Save $60.01,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,255116,specials,online_incl_delivery,each,2499,3999,,1,costco_saving,Save $15.00,,,,,,2026-12-07T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,253363,specials,online_incl_delivery,each,14999,24999,,1,costco_saving,Save $100.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,248366,specials,online_incl_delivery,each,34999,54999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,248365,specials,online_incl_delivery,each,34999,54999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,248364,specials,online_incl_delivery,each,34999,54999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,248361,specials,online_incl_delivery,each,34999,54999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2027-01-03T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,247384,specials,online_incl_delivery,each,25999,45999,,1,costco_saving,Save $200.00,,,,,,2026-11-26T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,246287,specials,online_incl_delivery,each,,,,1,costco_saving,Save $70.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,240077,specials,online_incl_delivery,each,169999,214999,,1,costco_saving,Save $450.00,,,,,,2026-12-02T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,240075,specials,online_incl_delivery,each,109999,154999,,1,costco_saving,Save $450.00,,,,,,2026-12-02T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,238372,specials,online_incl_delivery,each,54999,67999,,1,costco_saving,Save $130.00,,,,,,2026-12-06T13:00:00Z,2026-12-10T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,234285,specials,online_incl_delivery,each,16999,21999,,1,costco_saving,Save $50.00,,,,,,2026-12-05T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:31Z,online,233250,specials,online_incl_delivery,each,139999,219999,,1,costco_saving,Save $800.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,231634,specials,online_incl_delivery,each,59999,89999,,1,costco_saving,Save $300.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,224114,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,223108,specials,online_incl_delivery,each,289999,369999,,1,costco_saving,Save $800.00,,,,,,2026-12-03T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026214,specials,online_incl_delivery,each,93999,119999,,1,costco_saving,Save $260.00,,,,,,2026-12-01T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026213,specials,online_incl_delivery,each,83999,109999,,1,costco_saving,Save $260.00,,,,,,2026-12-01T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026169,specials,online_incl_delivery,each,29999,34999,,1,costco_saving,Save $50.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026162,specials,online_incl_delivery,each,142999,199999,,1,costco_saving,Save $570.00,,,,,,2026-11-30T13:00:00Z,2026-12-15T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026112,specials,online_incl_delivery,each,243999,269999,,1,costco_saving,Save $260.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,2026105,specials,online_incl_delivery,each,162998,179999,,1,costco_saving,Save $170.01,,,,,,2026-12-02T13:00:00Z,2026-12-23T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,197708,specials,online_incl_delivery,each,164999,199999,,1,costco_saving,Save $350.00,,,,,,2026-11-09T13:00:00Z,2027-01-06T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,1934030,specials,online_incl_delivery,each,99999,179999,,1,costco_saving,Save $800.00,,,,,,2026-12-03T13:00:00Z,2026-12-21T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,1844965,specials,online_incl_delivery,each,1999,2699,,1,costco_saving,Save $7.00,,,2.5,PR,,2026-12-07T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,177543,specials,online_incl_delivery,each,19999,32999,,1,costco_saving,Save $130.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,1307752,specials,online_incl_delivery,each,1199998,1599998,,1,costco_saving,"Save $4,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,115696,specials,online_incl_delivery,each,14999,18999,,1,costco_saving,Save $40.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,289429,specials,online_incl_delivery,each,41999,49999,,1,costco_saving,Save $80.00,,,,,,2026-11-26T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,288082,specials,online_incl_delivery,each,41999,49999,,1,costco_saving,Save $80.00,,,,,,2026-11-30T13:00:00Z,2026-12-25T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,287549,specials,online_incl_delivery,each,8498,8999,,1,costco_saving,Save $5.01,,,11.34,100ML,$11.34 per 100 ml,2026-11-27T13:00:00Z,2026-12-31T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,287214,specials,online_incl_delivery,each,28999,38999,,1,costco_saving,Save $100.00,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,286553,specials,online_incl_delivery,each,379998,499998,,1,costco_saving,"Save $1,200.00",,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,286124,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-11-27T13:00:00Z,2026-12-31T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,281068,specials,online_incl_delivery,each,11999,14999,,1,costco_saving,Save $30.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,276836,specials,online_incl_delivery,each,54998,71999,,1,costco_saving,Save $170.01,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,275919,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-11-27T13:00:00Z,2026-12-31T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,275834,specials,online_incl_delivery,each,,,,1,costco_saving,Save $150.00,,,,,,2026-11-30T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,264932,specials,online_incl_delivery,each,27999,34999,,1,costco_saving,Save $70.00,,,,,,2026-11-11T13:00:00Z,2027-01-06T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,263504,specials,online_incl_delivery,each,16499,18999,,1,costco_saving,Save $25.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,263429,specials,online_incl_delivery,each,,,,1,costco_saving,Save $10.00,,,,,,2026-12-06T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,261310,specials,online_incl_delivery,each,173999,199999,,1,costco_saving,Save $260.00,,,,,,2026-11-18T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,259701,specials,online_incl_delivery,each,,,,1,costco_saving,Save $60.01,,,,,,2026-12-06T13:00:00Z,2026-12-10T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,258874,specials,online_incl_delivery,each,149999,184999,,1,costco_saving,Save $350.00,,,,,,2026-12-02T13:00:00Z,2027-01-06T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,254983,specials,online_incl_delivery,each,2499,3499,,1,costco_saving,Save $10.00,,,,,,2026-12-07T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,253371,specials,online_incl_delivery,each,14999,24999,,1,costco_saving,Save $100.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,253362,specials,online_incl_delivery,each,14999,24999,,1,costco_saving,Save $100.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,251775,specials,online_incl_delivery,each,69999,94999,,1,costco_saving,Save $250.00,,,,,,2026-12-04T13:00:00Z,2026-12-22T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,250845,specials,online_incl_delivery,each,159999,199999,,1,costco_saving,Save $400.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,247579,specials,online_incl_delivery,each,2199,3299,,1,costco_saving,Save $11.00,,,18.33,HN,,2026-11-29T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,240074,specials,online_incl_delivery,each,144999,189999,,1,costco_saving,Save $450.00,,,,,,2026-12-02T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,240071,specials,online_incl_delivery,each,60999,74999,,1,costco_saving,Save $140.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,237040,specials,online_incl_delivery,each,80998,92998,,1,costco_saving,Save $120.00,,,,,,2026-12-03T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,231632,specials,online_incl_delivery,each,29999,49999,,1,costco_saving,Save $200.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,229864,specials,online_incl_delivery,each,129998,169998,,1,costco_saving,Save $400.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,229702,specials,online_incl_delivery,each,329999,349999,,1,costco_saving,Save $200.00,,,,,,2026-12-07T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,229429,specials,online_incl_delivery,each,99999,124999,,1,costco_saving,Save $250.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,224305,specials,online_incl_delivery,each,129998,169998,,1,costco_saving,Save $400.00,,,,,,2026-12-07T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,222096,specials,online_incl_delivery,each,2599,3299,,1,costco_saving,Save $7.00,,,8.67,HG,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:37Z,online,21384,specials,online_incl_delivery,each,,,,1,costco_saving,Save $6.00,,,,,,2026-12-03T13:00:00Z,2027-01-17T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,207545,specials,online_incl_delivery,each,,,,1,costco_saving,Save $9.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,205567,specials,online_incl_delivery,each,,,,1,costco_saving,Save $25.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,202722,specials,online_incl_delivery,each,14998,24998,,1,costco_saving,Save $100.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026215,specials,online_incl_delivery,each,104999,129999,,1,costco_saving,Save $250.00,,,,,,2026-12-01T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026207,specials,online_incl_delivery,each,119999,139999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026206,specials,online_incl_delivery,each,109999,129999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026158,specials,online_incl_delivery,each,85999,109999,,1,costco_saving,Save $240.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026157,specials,online_incl_delivery,each,73999,89999,,1,costco_saving,Save $160.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026110,specials,online_incl_delivery,each,122999,149999,,1,costco_saving,Save $270.00,,,,,,2026-12-02T13:00:00Z,2026-12-23T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026108,specials,online_incl_delivery,each,63999,74999,,1,costco_saving,Save $110.00,,,,,,2026-12-02T13:00:00Z,2026-12-09T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026104,specials,online_incl_delivery,each,113998,119999,,1,costco_saving,Save $60.01,,,,,,2026-12-02T13:00:00Z,2026-12-23T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026068,specials,online_incl_delivery,each,,,,1,costco_saving,"Save $1,000.00",,,,,,2026-12-06T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026065,specials,online_incl_delivery,each,137999,149999,,1,costco_saving,Save $120.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,2026060,specials,online_incl_delivery,each,219999,239999,,1,costco_saving,Save $200.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,202532,specials,online_incl_delivery,each,79999,99999,,1,costco_saving,Save $200.00,,,,,,2026-12-07T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,202439,specials,online_incl_delivery,each,199999,239999,,1,costco_saving,Save $400.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,202297,specials,online_incl_delivery,each,99999,129999,,1,costco_saving,Save $300.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,202241,specials,online_incl_delivery,each,59999,66999,,1,costco_saving,Save $70.00,,,,,,,,,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,200787,specials,online_incl_delivery,each,,,,1,costco_saving,Save $8.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,196686,specials,online_incl_delivery,each,11499,21999,,1,costco_saving,Save $105.00,,,,,,2026-11-18T13:00:00Z,2026-12-26T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,191423,specials,online_incl_delivery,each,79999,89999,,1,costco_saving,Save $100.00,,,,,,2026-12-02T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1861844,specials,online_incl_delivery,each,29997,59997,,1,costco_saving,Save $300.00,,,,,,2026-11-05T13:00:00Z,2026-12-17T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1812749,specials,online_incl_delivery,each,89999,129999,,1,costco_saving,Save $400.00,,,,,,2026-12-01T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1812748,specials,online_incl_delivery,each,89999,119999,,1,costco_saving,Save $300.00,,,,,,2026-12-04T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1807220,specials,online_incl_delivery,each,99999,179999,,1,costco_saving,Save $800.00,,,,,,2026-12-03T13:00:00Z,2026-12-21T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1782919,specials,online_incl_delivery,each,29997,59997,,1,costco_saving,Save $300.00,,,,,,2026-11-05T13:00:00Z,2026-12-17T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,178271,specials,online_incl_delivery,each,89999,109999,,1,costco_saving,Save $200.00,,,,,,2026-12-03T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,177051,specials,online_incl_delivery,each,14996,24996,,1,costco_saving,Save $100.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,166306,specials,online_incl_delivery,each,29999,43999,,1,costco_saving,Save $140.00,,,,,,2026-11-27T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1650539,specials,online_incl_delivery,each,599999,999999,,1,costco_saving,"Save $4,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1591538,specials,online_incl_delivery,each,999999,1499999,,1,costco_saving,"Save $5,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1562674,specials,online_incl_delivery,each,799999,1099999,,1,costco_saving,"Save $3,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1538802,specials,online_incl_delivery,each,949999,1349999,,1,costco_saving,"Save $4,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1525503,specials,online_incl_delivery,each,999999,1399999,,1,costco_saving,"Save $4,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1525204,specials,online_incl_delivery,each,1499999,2299999,,1,costco_saving,"Save $8,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1495062,specials,online_incl_delivery,each,949998,1379998,,1,costco_saving,"Save $4,300.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1494989,specials,online_incl_delivery,each,999999,1499999,,1,costco_saving,"Save $5,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1476213,specials,online_incl_delivery,each,1599998,2199999,,1,costco_saving,"Save $6,000.01",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1473232,specials,online_incl_delivery,each,1199998,1799999,,1,costco_saving,"Save $6,000.01",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1444927,specials,online_incl_delivery,each,799999,1299999,,1,costco_saving,"Save $5,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,142026,specials,online_incl_delivery,each,,,,1,costco_saving,Save $5.01,,,,,,2026-11-23T13:00:00Z,2026-12-24T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,134705,specials,online_incl_delivery,each,364999,384999,,1,costco_saving,Save $200.00,,,,,,2026-12-07T13:00:00Z,2026-12-16T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,1288105,specials,online_incl_delivery,each,899999,1299999,,1,costco_saving,"Save $4,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,126257,specials,online_incl_delivery,each,879999,1099999,,1,costco_saving,"Save $2,200.00",,,,,,2026-11-28T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,126256,specials,online_incl_delivery,each,699999,879999,,1,costco_saving,"Save $1,800.00",,,,,,2026-11-28T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,126255,specials,online_incl_delivery,each,529999,659999,,1,costco_saving,"Save $1,300.00",,,,,,2026-11-28T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,126254,specials,online_incl_delivery,each,349999,439999,,1,costco_saving,Save $900.00,,,,,,2026-11-28T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:42Z,online,126253,specials,online_incl_delivery,each,179998,229999,,1,costco_saving,Save $500.01,,,,,,2026-11-28T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:45Z,online,1233835,specials,online_incl_delivery,each,1299999,1999999,,1,costco_saving,"Save $7,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:45Z,online,1186619,specials,online_incl_delivery,each,799999,1249999,,1,costco_saving,"Save $4,500.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:45Z,online,1074647,specials,online_incl_delivery,each,1299998,1849998,,1,costco_saving,"Save $5,500.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:45Z,online,1010709,specials,online_incl_delivery,each,1149999,1649999,,1,costco_saving,"Save $5,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:36:59Z,specials,2026-12-08T20:37:45Z,online,1007636,specials,online_incl_delivery,each,999999,1699999,,1,costco_saving,"Save $7,000.00",,,,,,2026-11-25T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:38:29Z,online,270664,range,online_incl_delivery,each,2998,4998,,1,costco_saving,Save $20.00,,,,,,2026-11-24T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:39:06Z,online,1851465,range,online_incl_delivery,each,6999,8999,,1,costco_saving,Save $20.00,,,,,,2026-12-08T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:39:06Z,online,276834,range,online_incl_delivery,each,47999,61999,,1,costco_saving,Save $140.00,,,,,,,,,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:39:28Z,online,1901732,range,online_incl_delivery,each,2499,3999,,1,costco_saving,Save $15.00,,,,,,2026-12-08T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:39:37Z,online,276837,range,online_incl_delivery,each,83999,109999,,1,costco_saving,Save $260.00,,,,,,,,,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:39:46Z,online,215738,range,online_incl_delivery,each,4999,9499,,1,costco_saving,Save $45.00,,,,,,2026-12-08T13:00:00Z,2026-12-14T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:40:14Z,online,1938013,range,online_incl_delivery,each,4499,5999,,1,costco_saving,Save $15.00,,,,,,2026-12-08T13:00:00Z,2026-12-12T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:40:24Z,online,8523155,range,online_incl_delivery,each,2999,3999,,1,costco_saving,Save $10.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:40:53Z,online,239567,range,online_incl_delivery,each,1699,2699,,1,costco_saving,Save $10.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:40:53Z,online,239551,range,online_incl_delivery,each,1699,2699,,1,costco_saving,Save $10.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:44:34Z,online,278076,range,online_incl_delivery,each,13999,29999,,1,costco_saving,Save $160.00,,,,,,2026-12-08T13:00:00Z,2026-12-22T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:44:44Z,online,2695365,range,online_incl_delivery,each,4999,6999,,1,costco_saving,Save $20.00,,,,,,2026-12-08T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:45:34Z,online,235083,range,online_incl_delivery,each,2499,3999,,1,costco_saving,Save $15.00,,,,,,2026-12-08T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:45:44Z,online,229583,range,online_incl_delivery,each,24999,39999,,1,costco_saving,Save $150.00,,,,,,2026-12-07T13:00:00Z,2026-12-20T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:45:57Z,online,201550,range,online_incl_delivery,each,53997,59998,,1,costco_saving,Save $60.01,,,,,,2026-12-07T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:14Z,online,194905,range,online_incl_delivery,each,9999,14999,,1,costco_saving,Save $50.00,,,,,,2026-12-07T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:26Z,online,1695578,range,online_incl_delivery,each,14999,18999,,1,costco_saving,Save $40.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:26Z,online,1695575,range,online_incl_delivery,each,14999,18999,,1,costco_saving,Save $40.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:26Z,online,166943,range,online_incl_delivery,each,99999,139999,,1,costco_saving,Save $400.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:42Z,online,136452,range,online_incl_delivery,each,38999,63999,,1,costco_saving,Save $250.00,,,,,,2026-12-07T13:00:00Z,2026-12-11T12:59:59Z,store,1
+2026-12-08T20:37:45Z,range,2026-12-08T20:46:54Z,online,1193833,range,online_incl_delivery,each,5999,9999,,1,costco_saving,Save $40.00,,,,,,2026-12-08T13:00:00Z,2026-12-13T12:59:59Z,store,1
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,273598,catalogue,in_store,each,39999,53999,,1,costco_booklet,In-warehouse saving: $140.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,287210,catalogue,in_store,each,28999,38999,,1,costco_booklet,In-warehouse saving: $100.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,287214,catalogue,in_store,each,28999,38999,,1,costco_booklet,In-warehouse saving: $100.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,229033,catalogue,in_store,each,19999,34999,,1,costco_booklet,In-warehouse saving: $150.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,195816,catalogue,in_store,each,11999,19999,,1,costco_booklet,In-warehouse saving: $80.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,276891,catalogue,in_store,each,29999,39999,,1,costco_booklet,In-warehouse saving: $100.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,280036,catalogue,in_store,each,94999,119999,,1,costco_booklet,In-warehouse saving: $250.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,287412,catalogue,in_store,each,119999,149999,,1,costco_booklet,In-warehouse saving: $300.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,9293949,catalogue,in_store,each,2399,2999,,1,costco_booklet,In-warehouse saving: $6.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,1012885,catalogue,in_store,each,1599,1999,,1,costco_booklet,In-warehouse saving: $4.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:42Z,warehouse,1012891,catalogue,in_store,each,1599,1999,,1,costco_booklet,In-warehouse saving: $4.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,1938013,catalogue,in_store,each,3999,4999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,241360,catalogue,in_store,each,4999,6999,,1,costco_booklet,In-warehouse saving: $20.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,260637,catalogue,in_store,each,2999,3999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,50634,catalogue,in_store,each,54999,69999,,1,costco_booklet,In-warehouse saving: $150.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,100176,catalogue,in_store,each,4999,6499,,1,costco_booklet,In-warehouse saving: $15.00 off,,,41.66,100EA,$41.66 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,219793,catalogue,in_store,each,4999,6499,,1,costco_booklet,In-warehouse saving: $15.00 off,,,41.66,100EA,$41.66 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,1326264,catalogue,in_store,each,2399,2999,,1,costco_booklet,In-warehouse saving: $6.00 off,,,12,1EA,$12.00 per each,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,1796162,catalogue,in_store,each,3499,4499,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,2826602,catalogue,in_store,each,2999,3999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:47:53Z,warehouse,198719,catalogue,in_store,each,4499,5999,,1,costco_booklet,In-warehouse saving: $15.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,248170,catalogue,in_store,each,9999,14999,,1,costco_booklet,In-warehouse saving: $50.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,223270,catalogue,in_store,each,14999,22999,,1,costco_booklet,In-warehouse saving: $80.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,113760,catalogue,in_store,each,999,1299,,1,costco_booklet,In-warehouse saving: $3.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,688964,catalogue,in_store,each,1999,2499,,1,costco_booklet,In-warehouse saving: $5.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,260432,catalogue,in_store,each,3199,3999,,1,costco_booklet,In-warehouse saving: $8.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,260434,catalogue,in_store,each,2799,3499,,1,costco_booklet,In-warehouse saving: $7.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:00Z,warehouse,1992252,catalogue,in_store,each,4999,7999,,1,costco_booklet,In-warehouse saving: $30.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,1112221,catalogue,in_store,each,3999,4999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,228585,catalogue,in_store,each,1999,2999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,3.33,1EA,$3.33 per each,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,1324688,catalogue,in_store,each,1999,2999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,38760,catalogue,in_store,each,1299,1699,,1,costco_booklet,In-warehouse saving: $4.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,1654531,catalogue,in_store,each,1299,1699,,1,costco_booklet,In-warehouse saving: $4.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,269555,catalogue,in_store,each,1299,1699,,1,costco_booklet,In-warehouse saving: $4.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,203246,catalogue,in_store,each,1999,2999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,3.62,100G,$3.62 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,246612,catalogue,in_store,each,1799,2299,,1,costco_booklet,In-warehouse saving: $5.00 off,,,1.2,100ML,$1.20 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,47394,catalogue,in_store,each,1799,2299,,1,costco_booklet,In-warehouse saving: $5.00 off,,,1.2,100ML,$1.20 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:08Z,warehouse,47395,catalogue,in_store,each,1799,2299,,1,costco_booklet,In-warehouse saving: $5.00 off,,,1.2,100ML,$1.20 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,35945,catalogue,in_store,each,1499,1999,,1,costco_booklet,In-warehouse saving: $5.00 off,,,0.94,100G,$0.94 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,141624,catalogue,in_store,each,5799,7299,,1,costco_booklet,In-warehouse saving: $15.00 off,,,,,,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,205717,catalogue,in_store,each,3999,4999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,4,100G,$4.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,145297,catalogue,in_store,each,3999,4999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,4,100G,$4.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,42658,catalogue,in_store,each,849,1099,,1,costco_booklet,In-warehouse saving: $2.50 off,,,3.03,100G,$3.03 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,222096,catalogue,in_store,each,1899,2499,,1,costco_booklet,In-warehouse saving: $6.00 off,,,6.33,100G,$6.33 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,251860,catalogue,in_store,each,1899,2499,,1,costco_booklet,In-warehouse saving: $6.00 off,,,6.33,100G,$6.33 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,208411,catalogue,in_store,each,2699,3399,,1,costco_booklet,In-warehouse saving: $7.00 off,,,14.99,100EA,$14.99 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,218068,catalogue,in_store,each,3999,4999,,1,costco_booklet,In-warehouse saving: $10.00 off,,,22.22,100EA,$22.22 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:21Z,warehouse,251910,catalogue,in_store,each,2699,3399,,1,costco_booklet,In-warehouse saving: $7.00 off,,,17.99,100EA,$17.99 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,263600,catalogue,in_store,each,2299,2899,,1,costco_booklet,In-warehouse saving: $6.00 off,,,15.33,100EA,$15.33 per 100,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,258057,catalogue,in_store,each,799,999,,1,costco_booklet,In-warehouse saving: $2.00 off,,,7.26,1KG,$7.26 per kg,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,106745,catalogue,in_store,each,1199,1599,,1,costco_booklet,In-warehouse saving: $4.00 off,,,0.89,100G,$0.89 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,106747,catalogue,in_store,each,1199,1599,,1,costco_booklet,In-warehouse saving: $4.00 off,,,0.89,100G,$0.89 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,49088,catalogue,in_store,each,799,999,,1,costco_booklet,In-warehouse saving: $2.00 off,,,1.25,100G,$1.25 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,224525,catalogue,in_store,each,799,999,,1,costco_booklet,In-warehouse saving: $2.00 off,,,1.25,100G,$1.25 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,1945800,catalogue,in_store,each,2149,2699,,1,costco_booklet,In-warehouse saving: $5.50 off,,,2.15,100G,$2.15 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,41723,catalogue,in_store,each,2399,2999,,1,costco_booklet,In-warehouse saving: $6.00 off,,,3.96,100G,$3.96 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,146913,catalogue,in_store,each,2399,2999,,1,costco_booklet,In-warehouse saving: $6.00 off,,,2,100G,$2.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,21886,catalogue,in_store,each,1999,2499,,1,costco_booklet,In-warehouse saving: $5.00 off,,,0.42,100ML,$0.42 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:27Z,warehouse,33911,catalogue,in_store,each,1999,2499,,1,costco_booklet,In-warehouse saving: $5.00 off,,,0.42,100ML,$0.42 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,234466,catalogue,in_store,each,1399,1799,,1,costco_booklet,In-warehouse saving: $4.00 off,,,2.33,100G,$2.33 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,243653,catalogue,in_store,each,949,1199,,1,costco_booklet,In-warehouse saving: $2.50 off,,,1.15,100G,$1.15 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,106150,catalogue,in_store,each,999,1299,,1,costco_booklet,In-warehouse saving: $3.00 off,,,1,100G,$1.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,136351,catalogue,in_store,each,1899,2399,,1,costco_booklet,In-warehouse saving: $5.00 off,,,1.9,100G,$1.90 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,135507,catalogue,in_store,each,1799,2299,,1,costco_booklet,In-warehouse saving: $5.00 off,,,2.25,100G,$2.25 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,128705,catalogue,in_store,each,1049,1399,,1,costco_booklet,In-warehouse saving: $3.50 off,,,0.17,100ML,$0.17 per 100ml,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,26425,catalogue,in_store,each,999,1299,,1,costco_booklet,In-warehouse saving: $3.00 off,,,1,100G,$1.00 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,176047,catalogue,in_store,each,1149,1499,,1,costco_booklet,In-warehouse saving: $3.50 off,,,0.67,100G,$0.67 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
+2026-12-08T20:47:18Z,catalogue,2026-12-08T20:48:35Z,warehouse,158015,catalogue,in_store,each,2799,3499,,1,costco_booklet,In-warehouse saving: $7.00 off,,,0.82,100G,$0.82 per 100g,2026-11-22T13:00:00Z,2026-12-20T12:59:59Z,catalogue,
