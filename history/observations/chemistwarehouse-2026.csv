@@ -5758,3 +5758,5 @@ run_started_at,run_kind,observed_at,store_ref,product_id,source,price_basis,pric
 2026-12-23T07:48:13Z,range,2026-12-23T07:55:40Z,online,2725358,range,online,each,2500,,4995,1,clearance,Clearance,,,,,,,,,1
 2026-12-23T07:48:13Z,range,2026-12-23T07:55:40Z,online,2736812,range,online,each,2500,,2995,1,clearance,Clearance,,,,,,,,,1
 2026-12-23T07:48:13Z,range,2026-12-23T07:55:40Z,online,2734438,range,online,each,2500,,4675,1,clearance,Clearance,,,,,,,,,1
+2026-12-29T22:57:21Z,range,2026-12-29T23:00:02Z,online,2654506,range,online,each,150,,599,1,clearance,Clearance,,,,,,,,,1
+2026-12-29T22:57:21Z,range,2026-12-29T23:00:02Z,online,2654500,range,online,each,150,,599,1,clearance,Clearance,,,,,,,,,1

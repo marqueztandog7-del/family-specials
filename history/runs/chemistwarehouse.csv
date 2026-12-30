@@ -14,3 +14,4 @@ chemistwarehouse,range,mac,2026-12-01T20:48:41Z,2026-12-01T20:56:29Z,partial,96,
 chemistwarehouse,range,mac,2026-12-08T20:48:50Z,2026-12-08T20:56:30Z,partial,94,26216,1818,Some pages weren't read (see run_coverage)
 chemistwarehouse,range,mac,2026-12-15T20:47:33Z,2026-12-15T20:54:42Z,partial,94,26214,9585,Some pages weren't read (see run_coverage)
 chemistwarehouse,range,mac,2026-12-23T07:48:13Z,2026-12-23T07:55:41Z,partial,96,26209,12087,Some pages weren't read (see run_coverage)
+chemistwarehouse,range,mac,2026-12-29T22:57:21Z,2026-12-29T23:17:26Z,blocked,6,523,239,POST https://42NP1V2I98-dsn.algolia.net/1/indexes/*/queries?x-algolia-api-key=3ce54af79eae81a18144a7aa7ee10ec2&x-algolia-application-id=42NP1V2I98 failed: The read operation timed out
